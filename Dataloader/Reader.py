@@ -39,8 +39,8 @@ def _unifier(_set,_min):
 def dataser_reader():
     _min = 88320
 
-    csv_files_Faulty  = read_csv_files(r'Dataset\Gear Orginal\BrokenTooth')
-    csv_files_Healthy = read_csv_files(r'Dataset\Gear Orginal\Healthy')
+    csv_files_Faulty  = read_csv_files(os.path.join('Dataset', 'Gear Orginal', 'BrokenTooth'))
+    csv_files_Healthy = read_csv_files(os.path.join('Dataset', 'Gear Orginal', 'Healthy'))
 
     _Faulty = array_iefier(csv_files_Faulty)
     _Health = array_iefier(csv_files_Healthy)
